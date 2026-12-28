@@ -9614,3 +9614,29 @@ button.vote-option:hover:not(:disabled) {
     transition: none;
   }
 }
+
+/* Download the data */
+
+.data-intro {
+  max-width: 68ch;
+  margin-top: 8px;
+}
+
+.data-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.data-files {
+  padding: 16px 20px;
+}
+
+.data-files td:first-child {
+  white-space: nowrap;
+}
+
+.data-files td {
+  vertical-align: top;
+}

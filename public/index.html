@@ -72,6 +72,7 @@
             </p>
             <div class="hero-actions">
               <a class="btn btn-ghost" href="#lifetime">See the numbers</a>
+              <a class="btn btn-ghost" href="#data">Download the data</a>
             </div>
           </div>
         </div>
@@ -201,6 +202,37 @@
               </figcaption>
               <div class="table-scroll"><table id="months-table"></table></div>
             </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- The files are in data/download/. What each column means is in its README.txt. -->
+      <section class="section" id="data" aria-labelledby="data-title">
+        <div class="wrap">
+          <h2 class="page-title" id="data-title">Download the data</h2>
+          <p class="section-note data-intro">
+            Want to dig into it yourself? This is what the server recorded, from 30 September to 18 November 2026. There
+            are no names, Steam IDs or Discord IDs in it, and at least 10 players share every row of the player file, so
+            nobody can be picked out.
+          </p>
+          <div class="data-actions">
+            <a class="btn btn-ghost" href="data/download/gaminginit-data.zip" download>Download everything (ZIP, 10 KB)</a>
+            <a class="btn btn-ghost" href="data/download/README.txt">What the columns mean</a>
+          </div>
+          <div class="card data-files">
+            <table>
+              <thead>
+                <tr><th scope="col">File</th><th scope="col">What is in it</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><a href="data/download/players.csv" download>players.csv</a></td><td>A row for each player: the week they joined, days and hours played, and whether they came back</td></tr>
+                <tr><td><a href="data/download/daily.csv" download>daily.csv</a></td><td>A row for each day: players, minutes, matches, visits, and when people left</td></tr>
+                <tr><td><a href="data/download/matches.csv" download>matches.csv</a></td><td>A row for each match: map, length, scores and players</td></tr>
+                <tr><td><a href="data/download/weekly.csv" download>weekly.csv</a></td><td>A row for each week: players, new players, regulars and matches</td></tr>
+                <tr><td><a href="data/download/monthly.csv" download>monthly.csv</a></td><td>The same for each month</td></tr>
+                <tr><td><a href="data/download/cohorts.csv" download>cohorts.csv</a></td><td>How many of each week’s new players came back</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </section>
