@@ -32,6 +32,15 @@ describe('the files to download', () => {
     assert.deepEqual(rows('weekly.csv').map((r) => Number(r.split(',')[1])), weeks.map((w) => w.players));
   });
 
+  it('give the average visit shown on the page', () => {
+    const { average_stay_minutes: shown } = JSON.parse(readFileSync(new URL('../public/data/lifetime.json', import.meta.url), 'utf8'));
+    const [header] = read('daily.csv').split('\n');
+    const [stays, average] = ['stays', 'average_stay_minutes'].map((name) => header.split(',').indexOf(name));
+    const days = rows('daily.csv').map((row) => row.split(',')).filter((row) => row[average] !== '');
+    const total = days.reduce((n, row) => n + Number(row[stays]) * Number(row[average]), 0);
+    assert.ok(Math.abs(total / days.reduce((n, row) => n + Number(row[stays]), 0) - shown) < 0.1);
+  });
+
   it('are all linked from the page', () => {
     const page = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
     for (const name of readdirSync(folder)) assert.ok(page.includes(`data/download/${name}`), name);

@@ -1721,7 +1721,7 @@ export const publicLifetimeTiles = (l) => [
   ['Players so far', l.totals.players.toLocaleString('en-GB'), `${l.totals.players_last_30.toLocaleString('en-GB')} in the last 30 days`],
   ['Hours played', l.totals.player_hours.toLocaleString('en-GB'), 'added up across everyone'],
   ['Matches played', l.totals.matches.toLocaleString('en-GB'), `since ${l.since}`],
-  ['Typical stay', l.typical_stay_minutes === null ? '–' : formatHours(l.typical_stay_minutes), 'how long a player stays on'],
+  ['Average visit', l.average_stay_minutes === null ? '–' : formatHours(l.average_stay_minutes), 'from joining to leaving'],
 ];
 
 // The records, one line each, for those the bot has.
