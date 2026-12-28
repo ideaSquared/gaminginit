@@ -20,6 +20,13 @@ Every old page (`/stats`, `/live`, `/leaderboard`, `/discord` and so on) redirec
 The numbers are final: `public/data/lifetime.json` is a saved copy from the bot (to 18 November 2026) and nothing
 updates it. The bot is switched off, so there is nothing to fetch.
 
+## The download
+
+`public/data/download/` is the same records as CSV files for anyone to analyse, with a ZIP of all of them. They came from
+the bot's staff export (`GET /api/admin/lifetime.csv`) on 28 December 2026. `README.txt` there says what each column means.
+There are no names or IDs, and at least 10 players share every row of `players.csv` (`test/download.test.js` checks both).
+Discord and moderation counts were taken out. If a CSV changes, make the ZIP again.
+
 ## Try it locally
 
 ```bash
