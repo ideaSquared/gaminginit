@@ -1901,7 +1901,7 @@ describe('the public Lifetime section', () => {
     const l = {
       since: '2026-06-22',
       totals: { players: 1234, player_hours: 14210, matches: 590, players_last_30: 280, regulars: 71, regular_days: 14 },
-      typical_stay_minutes: 58,
+      average_stay_minutes: 58,
       records: { most_players: { day: '2026-09-13', players: 142 }, biggest_match: null, most_matches: { day: '2026-10-03', matches: 12 } },
     };
     assert.deepEqual(publicLifetimeTiles(l).map((t) => t[1]), ['1,234', '14,210', '590', '58 min']);

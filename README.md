@@ -18,7 +18,8 @@ Every old page (`/stats`, `/live`, `/leaderboard`, `/discord` and so on) redirec
 ## The numbers
 
 The numbers are final: `public/data/lifetime.json` is a saved copy from the bot (to 18 November 2026) and nothing
-updates it. The bot is switched off, so there is nothing to fetch.
+updates it. The bot is deleted, so there is nothing to fetch. The average visit is every visit since 5 October, from
+`daily.csv`. It replaced the bot's "typical stay", which counted near-empty days the same as busy ones.
 
 ## The download
 
